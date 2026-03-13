@@ -1,0 +1,25 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - AUTH_KEY=
+      - CALENDAR_KEY=
+      - CUSTODY_CALENDAR_KEY=
+    networks:
+      - app-network
+
+  ui:
+    build: ./ui
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

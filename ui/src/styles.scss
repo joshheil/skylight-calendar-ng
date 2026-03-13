@@ -1,0 +1,81 @@
+/* You can add global styles to this file, and also import other style files */
+
+.fc-event {
+  border-radius: 15px; /* Adjust for the desired pill curve */
+  padding: 2px 8px;     /* Adjust for spacing within the pill */
+  border: none;          /* Remove default borders */
+  color: white;           /* Set text color */
+   font-size: 1.0em;       /* Adjust font size */
+}
+
+.fc-event-title {
+  white-space: nowrap;     /* Prevent title from wrapping */
+  overflow: hidden;       /* Hide overflowing title text */
+  text-overflow: ellipsis; /* Add an ellipsis if title is too long */
+  color: black;
+}
+
+.fc-daygrid-event-dot {
+  display: none;
+}
+
+.tr { max-height: 200px; }
+
+.fc-event-time {
+  color: white;
+}
+
+.fc-bg-event {
+  .fc-event-title {
+    white-space: nowrap;     /* Prevent title from wrapping */
+    overflow: hidden;       /* Hide overflowing title text */
+    text-overflow: ellipsis; /* Add an ellipsis if title is too long */
+    color: black;
+  }
+}
+
+/* Example color overrides for events */
+.fc-event-josh {
+  background-color: #ff6565;
+  .fc-event-title {
+    color: white;
+  }
+}
+.fc-event-shannon {
+ background-color: #e7f152;
+ .fc-event-time {
+  color: black;
+}
+}
+.fc-event-gareth {
+background-color: #57c270;
+.fc-event-title {
+  color: white;
+}
+}
+.fc-event-alec {
+ background-color: #544bd3;
+ .fc-event-title {
+  color: white;
+}
+}
+.fc-event-zoey {
+  background-color: #f187ff;
+  .fc-event-title {
+    color: white;
+  }
+}
+
+.fc-event-emoji {
+  border: none;
+  background: none;
+  font-size: 1.5em;
+}
+
+.fc-event-default {
+  background-color: #696874;
+
+  .fc-event-title {
+    color: white;
+  }
+}
